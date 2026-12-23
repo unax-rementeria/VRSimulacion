@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: New Material
-  m_Shader: {fileID: 4800000, guid: 5d3e4d61fc2463d498ac9496890cf39b, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: b6f11eca2c1bc224b96750b4837e36ff, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -68,6 +68,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Texture2D:
+        m_Texture: {fileID: 2800000, guid: fca293b5562940e498ca2b8004c23613, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -100,10 +104,11 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0.035
     - _GlossyReflections: 0
-    - _LightAngle: 28.592981
+    - _LightAngle: 32.079723
     - _Metallic: 1
     - _OcclusionStrength: 1
     - _Parallax: 0.005
+    - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _Smoothness: 0.5
@@ -118,10 +123,12 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 0, g: 0.020182133, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _LightDirection: {r: -0.06008266, g: -0.06729617, b: 0.9959227, a: 0}
-    - _LightPosition: {r: -5.492, g: 4.923, b: -3.024, a: 0}
+    - _LightDir: {r: 0, g: 0, b: 0.00000008940697, a: 0}
+    - _LightDirection: {r: 0.77454954, g: 0.562107, b: 0.29001606, a: 0}
+    - _LightPos: {r: 0, g: 0, b: 0, a: 0}
+    - _LightPosition: {r: -0.66023445, g: 0.75423187, b: -1.3510805, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
